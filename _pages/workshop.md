@@ -29,7 +29,9 @@ The schedule is subject to change until the beginning of November.
 
 ### Networking Dinner
 
-An optional networking dinner is planned for Thursday night (26.11.). Venue TBA.
+An optional networking dinner is planned for Thursday night at 19:15 at [Kaisergarten](https://maps.app.goo.gl/RBrecc6L3gT4JSVE8).
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2331.489955880967!2d8.379970493724278!3d49.01041528091597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479706f9d9ee1b79%3A0xe28ea281c38c8336!2sKaisergarten!5e0!3m2!1sen!2sde!4v1795428501256!5m2!1sen!2sde" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 ## Workshop Organizers
 **Chair**: Sarah Quynh-Giang Ho (KIT)
